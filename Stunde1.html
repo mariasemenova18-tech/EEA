@@ -1,0 +1,1926 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lektion 1: A2-B1 | Schule, Ausbildung & Adjektive</title>
+    <!-- html2pdf for PDF generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --teal: #0D7377;
+            --teal-dark: #065A5C;
+            --teal-light: #14A3A8;
+            --navy: #0A1628;
+            --slate: #1B2A4A;
+            --rose: #D64550;
+            --rose-light: #E8717A;
+            --gold: #E8A838;
+            --gold-light: #F5C563;
+            --cream: #FDF8F0;
+            --light-bg: #F4F7FA;
+            --white: #FFFFFF;
+            --gray-100: #F1F5F9;
+            --gray-200: #E2E8F0;
+            --gray-400: #94A3B8;
+            --gray-600: #475569;
+            --gray-800: #1E293B;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 16px rgba(0,0,0,0.1);
+            --shadow-lg: 0 12px 40px rgba(0,0,0,0.12);
+            --shadow-xl: 0 20px 60px rgba(0,0,0,0.15);
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 20px;
+            --radius-xl: 28px;
+            --highlight: rgba(232, 168, 56, 0.4);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--gray-800);
+            background-color: var(--light-bg);
+            overflow-x: hidden;
+            font-size: 18px; /* Slightly larger base font for reading comfort */
+        }
+
+        /* Editing Utilities */
+        [contenteditable="true"] {
+            outline: none;
+            transition: background-color 0.2s;
+            border-radius: 4px;
+        }
+        
+        [contenteditable="true"]:focus,
+        [contenteditable="true"]:hover {
+            background-color: rgba(13, 115, 119, 0.05);
+            box-shadow: 0 0 0 2px rgba(13, 115, 119, 0.1);
+        }
+
+        /* ====== HERO SECTION ====== */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--teal-dark) 40%, var(--slate) 100%);
+            color: var(--white);
+            padding: 100px 24px 80px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            left: -100px;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(232,168,56,0.15) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 820px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.12);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: var(--gold-light);
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 12px;
+            letter-spacing: -1px;
+        }
+
+        .hero h1 span {
+            color: var(--gold);
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.05rem, 2vw, 1.3rem);
+            color: rgba(255,255,255,0.75);
+            max-width: 620px;
+            margin: 0 auto 36px;
+            font-weight: 400;
+        }
+
+        .hero-ribbon {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: var(--light-bg);
+            clip-path: ellipse(55% 100% at 50% 100%);
+        }
+
+        /* ====== NAVIGATION ====== */
+        .nav-bar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255,255,255,0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--gray-200);
+            padding: 0 24px;
+        }
+
+        .nav-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 56px;
+        }
+
+        .nav-logo {
+            font-weight: 800;
+            font-size: 1rem;
+            color: var(--navy);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-logo .dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: var(--teal);
+            border-radius: 50%;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 6px;
+            list-style: none;
+            overflow-x: auto;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--gray-600);
+            font-size: 0.82rem;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: color 0.2s, background 0.2s;
+            white-space: nowrap;
+        }
+
+        .nav-links a:hover {
+            color: var(--teal);
+            background: var(--gray-100);
+        }
+
+        /* ====== SECTION LAYOUT ====== */
+        .section {
+            padding: 80px 24px;
+        }
+
+        .section:nth-child(even) {
+            background: var(--white);
+        }
+
+        .section-inner {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .section-label {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--teal);
+            background: rgba(13,115,119,0.08);
+            padding: 4px 14px;
+            border-radius: 50px;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-size: clamp(1.6rem, 3vw, 2.2rem);
+            font-weight: 800;
+            color: var(--navy);
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .section-desc {
+            color: var(--gray-600);
+            font-size: 1.05rem;
+            margin-bottom: 36px;
+            max-width: 640px;
+        }
+
+        /* ====== LISTS & PROMPTS ====== */
+        .prompt-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 24px;
+        }
+
+        .prompt-item {
+            background: var(--white);
+            border-left: 4px solid var(--teal);
+            border-radius: 0 var(--radius-md) var(--radius-md) 0;
+            padding: 24px 28px;
+            box-shadow: var(--shadow-sm);
+            transition: border-color 0.25s;
+        }
+
+        .prompt-item:hover {
+            border-left-color: var(--rose);
+        }
+
+        .prompt-item strong {
+            display: block;
+            color: var(--navy);
+            margin-bottom: 6px;
+            font-size: 1.05rem;
+        }
+
+        /* ====== DRAG & DROP MATCH LIST ====== */
+        .match-board {
+            display: flex;
+            gap: 20px;
+            align-items: stretch;
+            margin-top: 24px;
+        }
+        
+        .drag-column, .static-column {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            list-style: none;
+        }
+        
+        .arrows-column {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            justify-content: space-between;
+        }
+        
+        .drag-item {
+            background: var(--white);
+            border: 2px solid var(--teal);
+            border-radius: var(--radius-sm);
+            cursor: grab;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 600;
+            color: var(--navy);
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+            height: 70px;
+            padding: 0 16px;
+            font-size: 0.95rem;
+        }
+        
+        .drag-item:active {
+            cursor: grabbing;
+        }
+        
+        .drag-item.dragging {
+            opacity: 0.4;
+            border-style: dashed;
+            box-shadow: none;
+        }
+        
+        .drag-handle {
+            color: var(--teal-light);
+            font-size: 1.4rem;
+            user-select: none;
+        }
+        
+        .static-item {
+            background: var(--gray-100);
+            border: 1px solid var(--gray-200);
+            border-radius: var(--radius-sm);
+            color: var(--gray-800);
+            height: 70px;
+            display: flex;
+            align-items: center;
+            padding: 0 16px;
+            line-height: 1.3;
+            font-size: 0.95rem;
+        }
+        
+        .match-arrow {
+            color: var(--teal);
+            font-weight: 800;
+            font-size: 1.5rem;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* ====== SCENARIO CARDS ====== */
+        .scenario-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 24px;
+        }
+
+        .scenario-card {
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            box-shadow: var(--shadow-sm);
+            border-top: 4px solid var(--navy);
+        }
+
+        .scenario-card h3 {
+            color: var(--navy);
+            font-size: 1.15rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .board-game-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-top: 24px;
+        }
+
+        .board-tile {
+            background: var(--white);
+            border: 2px solid var(--teal-light);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            text-align: center;
+            font-weight: 600;
+            color: var(--navy);
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 100px;
+        }
+
+        .board-tile span {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--gray-400);
+            margin-bottom: 8px;
+        }
+
+        /* ====== FLOWCHART ====== */
+        .flowchart {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            margin: 32px 0;
+            background: var(--cream);
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            border: 2px dashed var(--gold);
+        }
+
+        .flow-bubble {
+            background: var(--white);
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: 600;
+            color: var(--navy);
+            box-shadow: var(--shadow-sm);
+            border: 2px solid var(--teal);
+            text-align: center;
+            min-width: 250px;
+        }
+
+        .flow-bubble.b-side {
+            border-color: var(--rose);
+            background: var(--rose-light);
+            color: var(--white);
+        }
+
+        .flow-arrow {
+            color: var(--gray-400);
+            font-size: 1.5rem;
+            line-height: 1;
+        }
+        
+        .flow-row {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        /* ====== GRAMMAR TABLE ====== */
+        .grammar-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 24px;
+            font-size: 0.95rem;
+            overflow: hidden;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--gray-200);
+            background: var(--white);
+        }
+
+        .grammar-table thead th {
+            background: var(--navy);
+            color: var(--white);
+            padding: 14px 18px;
+            text-align: left;
+            font-weight: 700;
+            font-size: 0.88rem;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .grammar-table tbody td {
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--gray-200);
+            vertical-align: top;
+        }
+
+        .grammar-table tbody tr:nth-child(even) {
+            background: var(--gray-100);
+        }
+
+        .prep-highlight {
+            font-weight: 800;
+            color: var(--rose);
+            font-size: 1.1rem;
+        }
+
+        .watch-out {
+            background: rgba(232, 168, 56, 0.15);
+            border-left: 3px solid var(--gold);
+            padding: 12px 16px;
+            margin-top: 16px;
+            font-size: 0.95rem;
+            border-radius: 0 4px 4px 0;
+        }
+
+        /* ====== PRACTICE LIST ====== */
+        .practice-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-top: 24px;
+            counter-reset: practice-counter;
+        }
+
+        .practice-list li {
+            background: var(--white);
+            padding: 16px 20px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--gray-200);
+            font-size: 1rem;
+            position: relative;
+            padding-left: 48px;
+        }
+
+        .practice-list li::before {
+            counter-increment: practice-counter;
+            content: counter(practice-counter) ".";
+            position: absolute;
+            left: 20px;
+            top: 16px;
+            font-weight: 800;
+            color: var(--teal);
+        }
+
+        .blank-input {
+            display: inline-block;
+            min-width: 60px;
+            border-bottom: 2px dashed var(--gray-400);
+            color: var(--teal-dark);
+            font-weight: 700;
+            padding: 0 8px;
+            text-align: center;
+            background: rgba(13,115,119,0.05);
+        }
+
+        .blank-input:focus {
+            border-bottom-color: var(--teal);
+            outline: none;
+            background: rgba(13,115,119,0.1);
+        }
+
+        /* ====== WHITEBOARD ====== */
+        .whiteboard-container {
+            border: 2px solid var(--gray-200);
+            border-radius: var(--radius-lg);
+            background: var(--white);
+            overflow: hidden;
+            margin-top: 24px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .wb-toolbar {
+            background: var(--navy);
+            padding: 12px 20px;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .wb-btn {
+            background: var(--slate);
+            color: var(--white);
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 6px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+
+        .wb-btn:hover, .wb-btn.active {
+            background: var(--teal);
+            border-color: var(--teal-light);
+        }
+
+        .wb-color {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            border: 2px solid var(--white);
+            cursor: pointer;
+            padding: 0;
+        }
+
+        canvas {
+            display: block;
+            width: 100%;
+            height: 500px;
+            background: var(--white);
+            cursor: crosshair;
+        }
+
+        /* ====== SUM UP ====== */
+        .sum-up-box {
+            background: var(--teal);
+            color: var(--white);
+            padding: 32px;
+            border-radius: var(--radius-lg);
+            text-align: center;
+            margin-top: 40px;
+        }
+        .sum-up-box h2 {
+            color: var(--gold-light);
+            margin-bottom: 16px;
+        }
+        .sum-up-box p {
+            font-size: 1.1rem;
+        }
+
+        /* ====== FLOATING ACTION BUTTONS ====== */
+        .floating-actions {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 1000;
+        }
+
+        .fab-btn {
+            background: var(--teal);
+            color: var(--white);
+            border: none;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: var(--shadow-lg);
+            transition: transform 0.2s, background 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .fab-btn:hover {
+            transform: translateY(-3px);
+            background: var(--teal-dark);
+        }
+
+        .quizlet-btn {
+            background: #4255FF; /* Quizlet Blurple */
+        }
+        
+        .quizlet-btn:hover {
+            background: #2839d0;
+        }
+
+        /* ====== QUIZLET MODAL ====== */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(10, 22, 40, 0.6);
+            backdrop-filter: blur(4px);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background: var(--white);
+            padding: 30px;
+            border-radius: var(--radius-lg);
+            width: 90%;
+            max-width: 600px;
+            box-shadow: var(--shadow-xl);
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px; right: 20px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--gray-600);
+            transition: color 0.2s;
+        }
+
+        .close-modal:hover { color: var(--rose); }
+
+        .word-row {
+            display: flex; gap: 10px; margin-bottom: 12px;
+        }
+
+        .word-row input {
+            flex: 1; padding: 10px 14px; border: 1px solid var(--gray-200); border-radius: 6px; font-size: 1rem;
+        }
+
+        .word-row input:focus {
+            outline: none; border-color: var(--teal); box-shadow: 0 0 0 2px rgba(13,115,119,0.1);
+        }
+
+        #wordList {
+            max-height: 350px; overflow-y: auto; margin: 20px 0; padding-right: 10px;
+        }
+        
+        /* ====== LIVE CURSOR STYLES ====== */
+        .remote-cursor {
+            position: absolute;
+            pointer-events: none; /* Crucial so it doesn't block clicking */
+            z-index: 999999; /* Ensure it stays above everything */
+            transition: top 0.4s linear, left 0.4s linear;
+            display: flex;
+            align-items: flex-start;
+            opacity: 0;
+            animation: fadeInCursor 0.3s forwards;
+        }
+        
+        @keyframes fadeInCursor {
+            to { opacity: 1; }
+        }
+
+        .remote-cursor svg {
+            width: 22px;
+            height: 22px;
+            transform: rotate(-15deg);
+            filter: drop-shadow(1px 2px 3px rgba(0,0,0,0.3));
+            pointer-events: none;
+        }
+
+        .remote-cursor-label {
+            color: white;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-left: -5px;
+            margin-top: 15px;
+            white-space: nowrap;
+            box-shadow: var(--shadow-sm);
+            pointer-events: none;
+        }
+
+        /* ====== RESPONSIVE ====== */
+        @media (max-width: 768px) {
+            .hero { padding: 72px 20px 60px; }
+            .section { padding: 56px 16px; }
+            .nav-links { display: none; }
+            canvas { height: 400px; }
+            
+            .match-board {
+                flex-direction: column;
+            }
+            .arrows-column {
+                display: none;
+            }
+            .drag-item, .static-item {
+                height: auto;
+                min-height: 60px;
+                padding: 12px 16px;
+            }
+            .flow-row {
+                flex-direction: column;
+                gap: 16px;
+            }
+            .floating-actions {
+                bottom: 20px; right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Sync Status Indicator -->
+<div id="syncStatus" style="position: fixed; top: 15px; left: 50%; transform: translateX(-50%); background: rgba(10, 22, 40, 0.85); color: white; padding: 6px 16px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; z-index: 10000; display: flex; align-items: center; gap: 8px; backdrop-filter: blur(4px); border: 1px solid rgba(255,255,255,0.1);">
+    <span id="syncDot" style="display: block; width: 8px; height: 8px; background: var(--gold); border-radius: 50%; box-shadow: 0 0 8px var(--gold);"></span>
+    <span id="syncText">Connecting Classroom...</span>
+</div>
+
+<!-- Container for Live Cursors -->
+<div id="liveCursorsContainer" style="position: absolute; top: 0; left: 0; width: 100%; pointer-events: none; z-index: 999999;"></div>
+
+<!-- ====== HERO ====== -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-badge" contenteditable="true">A2/B1 Niveau • Deutsch lernen</div>
+        <h1 contenteditable="true">Schule, Ausbildung &amp; <span>Karriere</span></h1>
+        <p class="hero-subtitle" contenteditable="true">Lektion 1 — Deutschlandlabor Video, Adjektive, Nebensätze (weil/dass) und Pläne für die Zukunft.</p>
+    </div>
+    <div class="hero-ribbon"></div>
+</section>
+
+<!-- ====== NAV ====== -->
+<nav class="nav-bar">
+    <div class="nav-inner">
+        <a href="#" class="nav-logo"><span class="dot" contenteditable="true"></span> <span contenteditable="true">A2/B1 Deutsch</span></a>
+        <ul class="nav-links" id="navTabsContainer">
+            <li><a href="#" onclick="window.addNewTab(event)" style="background: var(--teal-light); color: white; padding: 4px 10px; font-weight: 800; border-radius: 50px;" title="Add Custom Tab">+</a></li>
+            <li><a href="#task1" contenteditable="true">1. Warm-Up</a></li>
+            <li><a href="#task2" contenteditable="true">2. Wortschatz</a></li>
+            <li><a href="#task4" contenteditable="true">4. Video</a></li>
+            <li><a href="#task8" contenteditable="true">8. Adjektive</a></li>
+            <li><a href="#task10" contenteditable="true">10. Grammatik</a></li>
+            <li><a href="#task12" contenteditable="true">12. Lesen</a></li>
+            <li><a href="#task14" contenteditable="true">14. Sprechen</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ====== TASK 1: WARM-UP ====== -->
+<section class="section" id="task1">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 1: Warm-Up (Спикинг)</span>
+        <h2 class="section-title" contenteditable="true">Deine Schulzeit 🎓</h2>
+        <p class="section-desc" contenteditable="true">Обсуди эти вопросы. Как прошло твое школьное и студенческое время?</p>
+        
+        <div class="scenario-grid" style="grid-template-columns: 1fr 1fr;">
+            <div class="scenario-card" style="border-top: 4px solid var(--teal);">
+                <h3 contenteditable="true" style="color: var(--teal); margin-bottom: 12px;">Die Schule</h3>
+                <p contenteditable="true" style="font-size: 0.95rem; font-weight: normal; margin-bottom: 8px;"><strong>1.</strong> Warst du eine gute Schülerin? Was war dein Lieblingsfach?</p>
+                <p contenteditable="true" style="font-size: 0.95rem; font-weight: normal; margin-bottom: 8px;"><strong>2.</strong> Hast du noch Kontakt zu deinen Schulfreunden?</p>
+            </div>
+            
+            <div class="scenario-card" style="border-top: 4px solid var(--rose);">
+                <h3 contenteditable="true" style="color: var(--rose); margin-bottom: 12px;">Die Uni / Ausbildung</h3>
+                <p contenteditable="true" style="font-size: 0.95rem; font-weight: normal; margin-bottom: 8px;"><strong>3.</strong> Was hast du studiert? Warum hast du dich für diesen Beruf entschieden?</p>
+                <p contenteditable="true" style="font-size: 0.95rem; font-weight: normal; margin-bottom: 8px;"><strong>4.</strong> Möchtest du in der Zukunft noch etwas Neues lernen?</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== TASK 2: VOCABULARY ====== -->
+<section class="section" id="task2">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 2: Wortschatz (Словарь)</span>
+        <h2 class="section-title" contenteditable="true">Schule und Ausbildung</h2>
+        <p class="section-desc" contenteditable="true">Соедини немецкие слова из темы учебы с их правильным значением. Перетащи слова слева направо.</p>
+
+        <div class="match-board">
+            <ul class="drag-column" id="mysteryVocab">
+                <li class="drag-item" id="drag-3" draggable="true">
+                    <span class="drag-handle" contenteditable="true">⋮⋮</span> <span contenteditable="true">das Abitur</span>
+                </li>
+                <li class="drag-item" id="drag-6" draggable="true">
+                    <span class="drag-handle" contenteditable="true">⋮⋮</span> <span contenteditable="true">die Ausbildung</span>
+                </li>
+                <li class="drag-item" id="drag-1" draggable="true">
+                    <span class="drag-handle" contenteditable="true">⋮⋮</span> <span contenteditable="true">die Note</span>
+                </li>
+                <li class="drag-item" id="drag-4" draggable="true">
+                    <span class="drag-handle" contenteditable="true">⋮⋮</span> <span contenteditable="true">sitzen bleiben</span>
+                </li>
+                <li class="drag-item" id="drag-2" draggable="true">
+                    <span class="drag-handle" contenteditable="true">⋮⋮</span> <span contenteditable="true">das Zeugnis</span>
+                </li>
+                <li class="drag-item" id="drag-5" draggable="true">
+                    <span class="drag-handle" contenteditable="true">⋮⋮</span> <span contenteditable="true">der Leistungsdruck</span>
+                </li>
+            </ul>
+            
+            <div class="arrows-column">
+                <div class="match-arrow">↔</div><div class="match-arrow">↔</div><div class="match-arrow">↔</div>
+                <div class="match-arrow">↔</div><div class="match-arrow">↔</div><div class="match-arrow">↔</div>
+            </div>
+            
+            <ul class="static-column">
+                <li class="static-item" contenteditable="true">a) Оценка за выполненную работу или тест.</li>
+                <li class="static-item" contenteditable="true">b) Официальный документ с итоговыми оценками за год.</li>
+                <li class="static-item" contenteditable="true">c) Выпускной экзамен, дающий право на поступление в университет.</li>
+                <li class="static-item" contenteditable="true">d) Остаться на второй год из-за плохих оценок.</li>
+                <li class="static-item" contenteditable="true">e) Стресс и давление из-за необходимости получать высокие оценки.</li>
+                <li class="static-item" contenteditable="true">f) Профессиональное обучение (в колледже или на предприятии).</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- ====== TASK 3: VOCABULARY PRACTICE ====== -->
+<section class="section" id="task3">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 3: Praxis (Практика)</span>
+        <h2 class="section-title" contenteditable="true">Wörter einsetzen</h2>
+        <p class="section-desc" contenteditable="true">Вставь подходящие слова из предыдущего задания в предложения.</p>
+
+        <ul class="practice-list">
+            <li><div contenteditable="true">Am Ende des Schuljahres bekommen alle Schüler ein <span class="blank-input"></span>.</div></li>
+            <li><div contenteditable="true">Nach der Schule mache ich eine <span class="blank-input"></span> als Krankenschwester.</div></li>
+            <li><div contenteditable="true">Max hat im Mathe-Test leider eine schlechte <span class="blank-input"></span> bekommen.</div></li>
+            <li><div contenteditable="true">In der 12. Klasse schreiben die Schüler das <span class="blank-input"></span>, um an der Uni studieren zu können.</div></li>
+            <li><div contenteditable="true">Viele Jugendliche haben psychische Probleme durch den großen <span class="blank-input"></span>.</div></li>
+            <li><div contenteditable="true">Wenn du nicht genug lernst, musst du vielleicht <span class="blank-input"></span>.</div></li>
+        </ul>
+    </div>
+</section>
+
+<!-- ====== TASK 4: VIDEO DW DEUTSCHLANDLABOR ====== -->
+<section class="section" id="task4">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 4: Video DW Deutschlandlabor</span>
+        <h2 class="section-title" contenteditable="true">Episode 1: Schule 🏫</h2>
+        <p class="section-desc" contenteditable="true">Посмотри выпуск DW Deutschlandlabor о школьной системе в Германии. Обрати внимание на произношение!</p>
+
+        <div style="background: var(--navy); padding: 40px; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); margin-bottom: 32px;">
+            <!-- YouTube Embed -->
+            <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; box-shadow: inset 0 0 20px rgba(0,0,0,0.8); background-color: #000;">
+                <!-- Using a standard YouTube search result for DW Deutschlandlabor 1 Schule. -->
+                <iframe src="https://www.youtube-nocookie.com/embed/1u4bYg-N_Zk?rel=0&modestbranding=1" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="Deutschlandlabor - Schule"></iframe>
+            </div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://learngerman.dw.com/de/1-schule/l-18722328/lm" target="_blank" rel="noopener noreferrer" style="color: var(--gold); text-decoration: underline; font-family: 'Segoe UI', sans-serif; font-size: 0.95rem; font-weight: bold;">🔗 Video blockiert? Öffne es direkt bei der Deutschen Welle (DW)</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== TASK 5: SHADOWING ====== -->
+<section class="section" id="task5">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 5: Shadowing (Чтение вслух)</span>
+        <h2 class="section-title" contenteditable="true">Mit dem Sprecher lesen 🗣️</h2>
+        <p class="section-desc" contenteditable="true">Открой манускрипт (Manuskript) к видео. Читай вслух синхронно с дикторами, стараясь максимально точно скопировать их интонацию и темп.</p>
+
+        <div class="scenario-card" style="border-top-color: var(--teal);">
+            <p contenteditable="true" style="line-height: 2; font-style: italic; color: var(--gray-600);">Auszug aus dem Manuskript:</p>
+            <p contenteditable="true" style="line-height: 2; margin-top: 10px;">
+                <strong>Nina:</strong> Hallo! Wir sind Nina und David. Wir reisen durch ganz Deutschland und suchen Antworten auf wichtige Fragen.<br>
+                <strong>David:</strong> Das ist das Deutschlandlabor. Heute geht es um das Thema "Schule".<br>
+                <strong>Nina:</strong> In Deutschland müssen alle Kinder zur Schule gehen. Die Schulpflicht beginnt mit sechs Jahren...
+            </p>
+        </div>
+        <div class="watch-out" contenteditable="true" style="text-align: center;">
+            <strong>Tipp:</strong> Обращай внимание на ударения в длинных словах (например: Schulpflicht, Deutschlandlabor).
+        </div>
+    </div>
+</section>
+
+<!-- ====== TASK 6: VIDEO COMPREHENSION ====== -->
+<section class="section" id="task6">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 6: Hörverstehen</span>
+        <h2 class="section-title" contenteditable="true">Richtig oder Falsch?</h2>
+        <p class="section-desc" contenteditable="true">На основе видео DW ответь, верны ли эти утверждения (R = Richtig / F = Falsch).</p>
+
+        <ul class="practice-list">
+            <li><div contenteditable="true"><span class="blank-input" style="min-width: 40px;"></span> 1. In Deutschland dürfen Kinder selbst entscheiden, ob sie in die Schule gehen wollen.</div></li>
+            <li><div contenteditable="true"><span class="blank-input" style="min-width: 40px;"></span> 2. Die Note "1" ist die beste Note in Deutschland.</div></li>
+            <li><div contenteditable="true"><span class="blank-input" style="min-width: 40px;"></span> 3. Ein normales Gymnasium dauert in der Regel bis zur 12. oder 13. Klasse.</div></li>
+            <li><div contenteditable="true"><span class="blank-input" style="min-width: 40px;"></span> 4. Die Note "6" bedeutet "sehr gut".</div></li>
+        </ul>
+    </div>
+</section>
+
+<!-- ====== TASK 7: WRITING ====== -->
+<section class="section" id="task7">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 7: Schreiben (Письмо)</span>
+        <h2 class="section-title" contenteditable="true">Zusammenfassung ✍️</h2>
+        <p class="section-desc" contenteditable="true">Напиши краткое резюме (Hauptthese / Zusammenfassung) видео своими словами. Что самое главное ты узнала о немецких школах?</p>
+
+        <div style="background: var(--white); border: 2px solid var(--gray-200); border-radius: var(--radius-md); padding: 20px; min-height: 150px; cursor: text;" contenteditable="true">
+            <em>Schreibe hier deine Zusammenfassung...</em>
+            <br><br><br><br>
+        </div>
+    </div>
+</section>
+
+<!-- ====== TASK 8: GRAMMAR THEORY (ADJEKTIVE) ====== -->
+<section class="section" id="task8">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 8: Grammatik (Теория)</span>
+        <h2 class="section-title" contenteditable="true">Adjektivdeklination (nach bestimmten Artikeln)</h2>
+        <p class="section-desc" contenteditable="true">Склонение прилагательных после определенного артикля (der, die, das) в Nominativ и Akkusativ.</p>
+
+        <table class="grammar-table">
+            <thead>
+                <tr>
+                    <th contenteditable="true">Kasus</th>
+                    <th contenteditable="true">Maskulin (der)</th>
+                    <th contenteditable="true">Feminin (die)</th>
+                    <th contenteditable="true">Neutral (das)</th>
+                    <th contenteditable="true">Plural (die)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td contenteditable="true"><strong>Nominativ</strong><br><span style="font-weight:normal; font-size: 0.85rem;">(Кто? Что?)</span></td>
+                    <td contenteditable="true">der neu<strong>e</strong> Job</td>
+                    <td contenteditable="true">die toll<strong>e</strong> Idee</td>
+                    <td contenteditable="true">das groß<strong>e</strong> Büro</td>
+                    <td contenteditable="true">die neu<strong>en</strong> Kollegen</td>
+                </tr>
+                <tr>
+                    <td contenteditable="true"><strong>Akkusativ</strong><br><span style="font-weight:normal; font-size: 0.85rem;">(Кого? Что?)</span></td>
+                    <td contenteditable="true">den neu<strong>en</strong> Job</td>
+                    <td contenteditable="true">die toll<strong>e</strong> Idee</td>
+                    <td contenteditable="true">das groß<strong>e</strong> Büro</td>
+                    <td contenteditable="true">die neu<strong>en</strong> Kollegen</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="watch-out" contenteditable="true" style="text-align: center;">
+            <strong>Wichtig:</strong> Изменяется только артикль и окончание мужского рода в Akkusativ (der -> den ...-en). Все множественные числа получают "-en"!
+        </div>
+    </div>
+</section>
+
+<!-- ====== TASK 9: GRAMMAR PRACTICE (ADJEKTIVE) ====== -->
+<section class="section" id="task9">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 9: Grammatik Praxis</span>
+        <h2 class="section-title" contenteditable="true">Adjektive einsetzen</h2>
+        <p class="section-desc" contenteditable="true">Вставь правильные окончания прилагательных (-e или -en).</p>
+
+        <ul class="practice-list">
+            <li><div contenteditable="true">Ich lese gerne das spannend<span class="blank-input"></span> Buch.</div></li>
+            <li><div contenteditable="true">Der streng<span class="blank-input"></span> Lehrer gibt uns heute viele Hausaufgaben.</div></li>
+            <li><div contenteditable="true">Wir fragen den neu<span class="blank-input"></span> Kollegen um Hilfe.</div></li>
+            <li><div contenteditable="true">Die jung<span class="blank-input"></span> Studenten gehen nach der Vorlesung ins Café.</div></li>
+            <li><div contenteditable="true">Sie hat die schwierig<span class="blank-input"></span> Prüfung endlich bestanden!</div></li>
+        </ul>
+    </div>
+</section>
+
+<!-- ====== TASK 10: GRAMMAR THEORY (WEIL/DASS) ====== -->
+<section class="section" id="task10">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 10: Schubert A2 (Теория)</span>
+        <h2 class="section-title" contenteditable="true">Nebensätze: weil / dass</h2>
+        <p class="section-desc" contenteditable="true">Придаточные предложения (Nebensätze) с <strong>weil</strong> (потому что) и <strong>dass</strong> (что) отправляют глагол в самый конец предложения!</p>
+
+        <div class="scenario-card" style="background: var(--white); border: 1px solid var(--gray-200);">
+            <div style="display: flex; align-items: center; justify-content: space-between; position: relative; max-width: 700px; margin: 0 auto;">
+                
+                <div style="position: relative; z-index: 2; text-align: left; width: 45%;">
+                    <div style="background: var(--teal-light); border: 2px solid var(--teal); padding: 16px; border-radius: 8px; box-shadow: var(--shadow-sm);">
+                        <strong contenteditable="true" style="color: var(--navy); font-size: 1.1rem;">WEIL (Grund - Причина)</strong><br>
+                        <em contenteditable="true">"Ich lerne Deutsch, weil ich in Berlin leben <strong>möchte</strong>."</em>
+                    </div>
+                </div>
+                
+                <div style="position: relative; z-index: 2; text-align: left; width: 45%;">
+                    <div style="background: var(--rose-light); border: 2px solid var(--rose); padding: 16px; border-radius: 8px; box-shadow: var(--shadow-sm);">
+                        <strong contenteditable="true" style="color: var(--white); font-size: 1.1rem;">DASS (Fakt - Факт)</strong><br>
+                        <em contenteditable="true" style="color: var(--white);">"Ich glaube, dass er heute nicht zur Arbeit <strong>kommt</strong>."</em>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="watch-out" style="max-width: 600px; margin: 30px auto 0; text-align: center;" contenteditable="true">
+                <strong>Regel:</strong> В обеих конструкциях спрягаемый глагол стоит на ПОСЛЕДНЕМ месте!
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== TASK 11: GRAMMAR PRACTICE (WEIL/DASS) ====== -->
+<section class="section" id="task11">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 11: Schubert A2 Übung</span>
+        <h2 class="section-title" contenteditable="true">Sätze verbinden 🔗</h2>
+        <p class="section-desc" contenteditable="true">Соедини два предложения, используя 'weil' или 'dass'. Не забудь перенести глагол в конец!</p>
+
+        <ul class="practice-list">
+            <li><div contenteditable="true"><strong>1.</strong> Ich finde es super. Die Universität ist kostenlos.<br>
+                <span style="color: var(--teal);">➔ Ich finde es super, <span class="blank-input" style="min-width: 250px;"></span></span>.</div></li>
+            <li><div contenteditable="true"><strong>2.</strong> Maria hat heute keine Zeit. Sie muss für die Prüfung lernen.<br>
+                <span style="color: var(--teal);">➔ Maria hat heute keine Zeit, <span class="blank-input" style="min-width: 250px;"></span></span>.</div></li>
+            <li><div contenteditable="true"><strong>3.</strong> Der Lehrer sagt. Wir schreiben morgen einen Test.<br>
+                <span style="color: var(--teal);">➔ Der Lehrer sagt, <span class="blank-input" style="min-width: 250px;"></span></span>.</div></li>
+            <li><div contenteditable="true"><strong>4.</strong> Ich lerne Vokabeln. Ich will den Test bestehen.<br>
+                <span style="color: var(--teal);">➔ Ich lerne Vokabeln, <span class="blank-input" style="min-width: 250px;"></span></span>.</div></li>
+        </ul>
+    </div>
+</section>
+
+<!-- ====== TASK 12: READING ====== -->
+<section class="section" id="task12">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 12: Lesen (Чтение)</span>
+        <h2 class="section-title" contenteditable="true">Mein Tag im Büro ☕</h2>
+        <p class="section-desc" contenteditable="true">Прочитай текст об обычном рабочем дне. Закрепляем базовый словарный запас (Deutsch Üben G).</p>
+
+        <div class="scenario-card" style="border-top-color: var(--navy);">
+            <p contenteditable="true" style="line-height: 2;">
+                Hallo, ich heiße Anna und ich bin Projektmanagerin. Mein Arbeitstag beginnt früh. Um 8 Uhr bin ich schon im Büro. Zuerst trinke ich einen Kaffee und lese meine E-Mails. Danach habe ich oft Meetings mit meinen Kollegen. Wir besprechen wichtige Termine und neue Projekte. <br><br>
+                Die Arbeit ist manchmal stressig, aber sie macht Spaß. Ich arbeite gerne im Team, weil meine Kollegen sehr freundlich und hilfsbereit sind. Um 13 Uhr machen wir zusammen eine Mittagspause in der Kantine. Nachmittags schreibe ich Berichte und telefoniere mit Kunden. Um 17 Uhr habe ich Feierabend. Dann gehe ich zum Sport oder treffe mich mit Freunden.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ====== TASK 13: READING COMPREHENSION ====== -->
+<section class="section" id="task13">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 13: Textverständnis</span>
+        <h2 class="section-title" contenteditable="true">Fragen zum Text</h2>
+        <p class="section-desc" contenteditable="true">Ответь на вопросы по тексту полными предложениями (auf Deutsch).</p>
+
+        <ul class="practice-list">
+            <li><div contenteditable="true">Was macht Anna als Erstes, wenn sie ins Büro kommt?<br><span class="blank-input" style="min-width: 300px;"></span></div></li>
+            <li><div contenteditable="true">Warum mag sie ihre Arbeit, obwohl sie stressig ist?<br><span class="blank-input" style="min-width: 300px;"></span></div></li>
+            <li><div contenteditable="true">Was passiert normalerweise um 13 Uhr?<br><span class="blank-input" style="min-width: 300px;"></span></div></li>
+            <li><div contenteditable="true">Was machst <strong>du</strong> normalerweise nach Feierabend?<br><span class="blank-input" style="min-width: 300px;"></span></div></li>
+        </ul>
+    </div>
+</section>
+
+<!-- ====== TASK 14: SPEAKING / WHAT IF ====== -->
+<section class="section" id="task14">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 14: Sprechen</span>
+        <h2 class="section-title" contenteditable="true">Was wäre, wenn...? 🤔</h2>
+        <p class="section-desc" contenteditable="true">Выбери карточку и ответь на вопрос. Практика говорения на абстрактные профессиональные темы.</p>
+
+        <div class="board-game-grid" style="grid-template-columns: 1fr 1fr;">
+            <div class="board-tile" style="border-color: var(--teal); min-height: 120px;" contenteditable="true">
+                Stell dir vor, du hast unendlich viel Geld. Welchen Beruf <strong>würdest</strong> du ausüben? (Oder würdest du gar nicht arbeiten?)
+            </div>
+            <div class="board-tile" style="border-color: var(--rose);" contenteditable="true">
+                Wenn du eine neue Sprache in 5 Minuten lernen könntest, <strong>welche Sprache</strong> wäre das und <strong>warum</strong>?
+            </div>
+            <div class="board-tile" style="border-color: var(--gold);" contenteditable="true">
+                Wenn du dein eigenes Unternehmen gründen würdest, <strong>was</strong> würdest du verkaufen oder anbieten?
+            </div>
+            <div class="board-tile" style="border-color: var(--navy);" contenteditable="true">
+                Was ist dein größtes berufliches Ziel für die nächsten 5 Jahre?
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== TASK 15: ROLE-PLAY ====== -->
+<section class="section" id="task15">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Task 15: Rollenspiel</span>
+        <h2 class="section-title" contenteditable="true">Das Vorstellungsgespräch 👔</h2>
+        <p class="section-desc" contenteditable="true">Разыграйте сценку собеседования на работу (Vorstellungsgespräch). Используй новую лексику!</p>
+
+        <div class="flowchart">
+            <div class="flow-bubble" contenteditable="true">
+                <strong>Chef / Interviewer (Lehrer):</strong><br>
+                "Guten Tag! Bitte stellen Sie sich kurz vor. Warum möchten Sie bei uns arbeiten?"
+            </div>
+            <div class="flow-arrow">↓</div>
+            <div class="flow-bubble b-side" contenteditable="true" style="background: var(--teal-light); border-color: var(--teal);">
+                <strong>Bewerber (Schüler):</strong><br>
+                <em>[Stell dich vor! Nutze 'weil' - "Ich möchte hier arbeiten, weil..."]</em>
+            </div>
+            <div class="flow-arrow">↓</div>
+            <div class="flow-bubble" contenteditable="true">
+                <strong>Chef / Interviewer (Lehrer):</strong><br>
+                "Was sind Ihre größten Stärken im Job? Sind Sie ein Teamplayer?"
+            </div>
+            <div class="flow-arrow">↓</div>
+            <div class="flow-bubble b-side" contenteditable="true" style="background: var(--teal-light); border-color: var(--teal);">
+                <strong>Bewerber (Schüler):</strong><br>
+                <em>[Antworte und nutze ein Adjektiv mit richtiger Endung, z.B. "ein guter Mitarbeiter", "neue Projekte"]</em>
+            </div>
+            <div class="flow-arrow">↓</div>
+            <div class="flow-bubble" contenteditable="true">
+                <strong>Chef / Interviewer (Lehrer):</strong><br>
+                "Haben Sie noch Fragen an uns?"
+            </div>
+            <div class="flow-arrow">↓</div>
+            <div class="flow-bubble b-side" contenteditable="true" style="background: var(--teal-light); border-color: var(--teal);">
+                <strong>Bewerber (Schüler):</strong><br>
+                <em>[Stelle eine Frage über Arbeitszeiten oder Urlaub!]</em>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====== INTERACTIVE WHITEBOARD ====== -->
+<section class="section" id="whiteboard">
+    <div class="section-inner">
+        <span class="section-label" contenteditable="true">Teacher's Space (Пространство учителя)</span>
+        <h2 class="section-title" contenteditable="true">Interaktives Whiteboard 🖍️</h2>
+        <p class="section-desc" contenteditable="true">Используй эти инструменты, чтобы рисовать схемы, объяснять грамматику или делать заметки в реальном времени.</p>
+
+        <div class="whiteboard-container">
+            <div class="wb-toolbar">
+                <button class="wb-btn active" data-tool="pencil" contenteditable="true">Stift</button>
+                <button class="wb-btn" data-tool="highlight" contenteditable="true">Marker</button>
+                <button class="wb-btn" data-tool="text" contenteditable="true">Text (Klick)</button>
+                <button class="wb-btn" data-tool="square" contenteditable="true">Viereck</button>
+                <button class="wb-btn" data-tool="circle" contenteditable="true">Kreis</button>
+                <button class="wb-btn" data-tool="arrow" contenteditable="true">Pfeil</button>
+                
+                <div style="width: 1px; height: 24px; background: rgba(255,255,255,0.3); margin: 0 10px;"></div>
+                
+                <input type="color" id="wbColor" class="wb-color" value="#0A1628" title="Farbe ändern">
+                <button class="wb-btn" id="wbClear" style="margin-left: auto; background: var(--rose);" contenteditable="true">Alles löschen</button>
+            </div>
+            <canvas id="boardCanvas"></canvas>
+        </div>
+    </div>
+</section>
+
+<!-- ====== SUM UP ====== -->
+<section class="section">
+    <div class="section-inner">
+        <div class="sum-up-box">
+            <h2 contenteditable="true">Gut gemacht! Lektion beendet! ✨</h2>
+            <p contenteditable="true"><strong>Was wir heute gelernt haben:</strong></p>
+            <ul style="list-style: none; margin-top: 16px; font-size: 1.05rem; line-height: 1.8; text-align: left; padding: 0 20px;">
+                <li contenteditable="true">✅ <strong>Wortschatz:</strong> Schule, Zeugnis, Ausbildung, Noten, Leistungsdruck.</li>
+                <li contenteditable="true">✅ <strong>Video-Training:</strong> DW Deutschlandlabor Folge 1 & Shadowing (Lesen mit dem Sprecher).</li>
+                <li contenteditable="true">✅ <strong>Grammatik 1:</strong> Adjektivdeklination (nach bestimmten Artikeln).</li>
+                <li contenteditable="true">✅ <strong>Grammatik 2:</strong> Nebensätze mit "weil" und "dass".</li>
+                <li contenteditable="true">✅ <strong>Sprechen:</strong> Ein Vorstellungsgespräch auf Deutsch führen.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- ====== FLOATING ACTIONS (SAVE, RESET & QUIZLET) ====== -->
+<div class="floating-actions" id="floatingActions">
+    <button class="fab-btn" onclick="window.scrollToWhiteboard()" title="Gehe zum Whiteboard">🖍️</button>
+    <button class="fab-btn quizlet-btn" onclick="openQuizletModal()" title="Export zu Quizlet">📝</button>
+    <button class="fab-btn save-btn" onclick="window.saveAsPDF()" title="Als PDF speichern">💾</button>
+    <button class="fab-btn" onclick="window.resetLesson()" style="background: var(--rose);" title="Lektion zurücksetzen">🔄</button>
+</div>
+
+<!-- ====== QUIZLET EXPORT MODAL ====== -->
+<div id="quizletModal" class="modal-overlay">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeQuizletModal()">&times;</span>
+        <h2 style="color: var(--navy);">Quizlet Exporter</h2>
+        <p style="margin-top: 8px; font-size: 0.95rem; color: var(--gray-600); margin-bottom: 24px;">Füge deutsche Wörter und ihre Übersetzungen hinzu. Kopiere den Text und füge ihn in Quizlet (Import-Tool) ein!</p>
+        
+        <div id="wordList">
+            <div class="word-row">
+                <input type="text" placeholder="Deutsches Wort" class="q-word">
+                <input type="text" placeholder="Übersetzung (RU/UA)" class="q-trans">
+            </div>
+            <div class="word-row">
+                <input type="text" placeholder="Deutsches Wort" class="q-word">
+                <input type="text" placeholder="Übersetzung (RU/UA)" class="q-trans">
+            </div>
+            <div class="word-row">
+                <input type="text" placeholder="Deutsches Wort" class="q-word">
+                <input type="text" placeholder="Übersetzung (RU/UA)" class="q-trans">
+            </div>
+        </div>
+        
+        <div style="display: flex; gap: 10px; margin-top: 20px;">
+            <button onclick="addWordRow()" class="wb-btn" style="flex: 1; text-align: center;">+ Neue Zeile</button>
+            <button id="copyQuizletBtn" onclick="copyForQuizlet()" class="wb-btn active" style="flex: 2; text-align: center; background: #4255FF; color: white; border: none;">📋 Für Quizlet kopieren</button>
+        </div>
+    </div>
+</div>
+
+<!-- Scripts -->
+<script>
+    // --- 1. Text Highlighting Script ---
+    document.addEventListener('keydown', function(e) {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'h') {
+            e.preventDefault(); 
+            const selection = window.getSelection();
+            if (!selection.rangeCount || selection.isCollapsed) return;
+            document.execCommand('hiliteColor', false, 'rgba(232, 168, 56, 0.4)'); // Gold highlight
+        }
+    });
+
+    // --- 2. Interactive Whiteboard Script ---
+    const canvas = document.getElementById('boardCanvas');
+    const ctx = canvas.getContext('2d');
+    
+    function resizeCanvas() {
+        canvas.width = canvas.parentElement.clientWidth;
+        canvas.height = 500; 
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    let isDrawing = false;
+    let pendingDraw = false;
+    let startX, startY;
+    let currentTool = 'pencil';
+    let currentColor = '#0A1628'; // Navy
+    let savedImageData;
+
+    const tools = document.querySelectorAll('.wb-btn[data-tool]');
+    const colorPicker = document.getElementById('wbColor');
+    const clearBtn = document.getElementById('wbClear');
+
+    tools.forEach(btn => {
+        btn.addEventListener('click', () => {
+            tools.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            currentTool = btn.dataset.tool;
+            canvas.style.cursor = currentTool === 'text' ? 'text' : 'crosshair';
+        });
+    });
+
+    colorPicker.addEventListener('change', (e) => {
+        currentColor = e.target.value;
+    });
+
+    clearBtn.addEventListener('click', () => {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        if (window.syncWhiteboardClear) window.syncWhiteboardClear();
+    });
+
+    function getMousePos(e) {
+        const rect = canvas.getBoundingClientRect();
+        return { x: e.clientX - rect.left, y: e.clientY - rect.top };
+    }
+
+    canvas.addEventListener('mousedown', (e) => {
+        const pos = getMousePos(e);
+        startX = pos.x;
+        startY = pos.y;
+
+        if (currentTool === 'text') {
+            const text = prompt("Enter text:");
+            if (text) {
+                ctx.font = "20px 'Segoe UI', Arial, sans-serif";
+                ctx.fillStyle = currentColor;
+                ctx.fillText(text, startX, startY);
+                if (window.syncWhiteboardDraw) {
+                    pendingDraw = true;
+                    window.syncWhiteboardDraw();
+                }
+            }
+            return;
+        }
+
+        isDrawing = true;
+        savedImageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+        ctx.beginPath();
+        ctx.moveTo(startX, startY);
+    });
+
+    canvas.addEventListener('mousemove', (e) => {
+        if (!isDrawing) return;
+        const pos = getMousePos(e);
+
+        if (currentTool === 'pencil' || currentTool === 'highlight') {
+            ctx.lineTo(pos.x, pos.y);
+            ctx.strokeStyle = currentTool === 'highlight' ? currentColor + '66' : currentColor; 
+            ctx.lineWidth = currentTool === 'highlight' ? 15 : 2;
+            ctx.lineCap = currentTool === 'highlight' ? 'square' : 'round';
+            ctx.lineJoin = 'round';
+            ctx.stroke();
+        } else {
+            ctx.putImageData(savedImageData, 0, 0);
+            drawShape(pos.x, pos.y);
+        }
+    });
+
+    canvas.addEventListener('mouseup', (e) => {
+        if (!isDrawing) return;
+        isDrawing = false;
+        if (currentTool !== 'pencil' && currentTool !== 'highlight') {
+            const pos = getMousePos(e);
+            drawShape(pos.x, pos.y);
+        }
+        if (window.syncWhiteboardDraw) {
+            pendingDraw = true;
+            window.syncWhiteboardDraw();
+        }
+    });
+
+    canvas.addEventListener('mouseout', () => {
+        if (isDrawing) {
+            isDrawing = false;
+            if (window.syncWhiteboardDraw) {
+                pendingDraw = true;
+                window.syncWhiteboardDraw();
+            }
+        }
+    });
+
+    function drawShape(endX, endY) {
+        ctx.beginPath();
+        ctx.strokeStyle = currentColor;
+        ctx.lineWidth = 2;
+
+        if (currentTool === 'square') {
+            ctx.strokeRect(startX, startY, endX - startX, endY - startY);
+        } else if (currentTool === 'circle') {
+            const radius = Math.sqrt(Math.pow(endX - startX, 2) + Math.pow(endY - startY, 2));
+            ctx.arc(startX, startY, radius, 0, 2 * Math.PI);
+            ctx.stroke();
+        } else if (currentTool === 'arrow') {
+            const headlen = 15; 
+            const angle = Math.atan2(endY - startY, endX - startX);
+            ctx.moveTo(startX, startY);
+            ctx.lineTo(endX, endY);
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.moveTo(endX, endY);
+            ctx.lineTo(endX - headlen * Math.cos(angle - Math.PI / 6), endY - headlen * Math.sin(angle - Math.PI / 6));
+            ctx.moveTo(endX, endY);
+            ctx.lineTo(endX - headlen * Math.cos(angle + Math.PI / 6), endY - headlen * Math.sin(angle + Math.PI / 6));
+            ctx.stroke();
+        }
+    }
+
+    // --- 3. Drag and Drop for Matching Task ---
+    function setupDragAndDrop(columnId) {
+        const dragColumn = document.getElementById(columnId);
+        if (!dragColumn) return;
+        const dragItems = dragColumn.querySelectorAll('.drag-item');
+
+        dragItems.forEach(item => {
+            item.addEventListener('dragstart', () => { item.classList.add('dragging'); });
+            item.addEventListener('dragend', () => { 
+                item.classList.remove('dragging'); 
+                if (window.syncDragOrder) window.syncDragOrder(columnId); 
+            });
+        });
+
+        dragColumn.addEventListener('dragover', e => {
+            e.preventDefault();
+            const afterElement = getDragAfterElement(dragColumn, e.clientY);
+            const draggable = document.querySelector('.dragging');
+            if (draggable) {
+                if (afterElement == null) dragColumn.appendChild(draggable);
+                else dragColumn.insertBefore(draggable, afterElement);
+            }
+        });
+
+        function getDragAfterElement(container, y) {
+            const draggableElements = [...container.querySelectorAll('.drag-item:not(.dragging)')];
+            return draggableElements.reduce((closest, child) => {
+                const box = child.getBoundingClientRect();
+                const offset = y - box.top - box.height / 2;
+                if (offset < 0 && offset > closest.offset) return { offset: offset, element: child };
+                else return closest;
+            }, { offset: Number.NEGATIVE_INFINITY }).element;
+        }
+    }
+    
+    // Initialize drag boards
+    setupDragAndDrop('mysteryVocab');
+
+    // --- 4. PDF Generation Script ---
+    window.saveAsPDF = function() {
+        // Temporarily hide UI elements we don't want in the final PDF document
+        document.getElementById('floatingActions').style.display = 'none';
+        document.getElementById('syncStatus').style.display = 'none';
+
+        const element = document.body;
+        // Calculate total height and width to create a single continuous page
+        const totalHeight = element.scrollHeight;
+        const totalWidth = element.scrollWidth;
+
+        const opt = {
+            margin:       0, 
+            filename:     'Deutsch-A2-Lektion-1.pdf',
+            image:        { type: 'jpeg', quality: 0.98 },
+            html2canvas:  { scale: 2, useCORS: true, windowWidth: totalWidth, scrollY: 0 },
+            jsPDF:        { unit: 'px', format: [totalWidth, totalHeight], orientation: 'portrait' }
+        };
+
+        // Generate and download
+        html2pdf().set(opt).from(element).save().then(() => {
+            // Restore UI elements after generation is done
+            document.getElementById('floatingActions').style.display = 'flex';
+            document.getElementById('syncStatus').style.display = 'flex';
+        });
+    }
+
+    // --- 5. Quizlet Modal Scripts ---
+    window.openQuizletModal = function() {
+        document.getElementById('quizletModal').style.display = 'flex';
+    }
+
+    window.closeQuizletModal = function() {
+        document.getElementById('quizletModal').style.display = 'none';
+    }
+
+    window.addWordRow = function() {
+        const row = document.createElement('div');
+        row.className = 'word-row';
+        row.innerHTML = '<input type="text" placeholder="Deutsches Wort" class="q-word"> <input type="text" placeholder="Übersetzung (RU/UA)" class="q-trans">';
+        document.getElementById('wordList').appendChild(row);
+        const wordList = document.getElementById('wordList');
+        wordList.scrollTop = wordList.scrollHeight;
+    }
+
+    window.copyForQuizlet = function() {
+        const rows = document.querySelectorAll('.word-row');
+        let output = '';
+        
+        rows.forEach(row => {
+            const word = row.querySelector('.q-word').value.trim();
+            const trans = row.querySelector('.q-trans').value.trim();
+            if (word || trans) output += `${word}\t${trans}\n`;
+        });
+
+        if (output) {
+            const textArea = document.createElement("textarea");
+            textArea.value = output;
+            document.body.appendChild(textArea);
+            textArea.select();
+            document.execCommand("copy");
+            document.body.removeChild(textArea);
+
+            const btn = document.getElementById('copyQuizletBtn');
+            const originalText = btn.innerText;
+            btn.innerText = "✅ Kopiert! Bereit zum Einfügen";
+            setTimeout(() => { btn.innerText = originalText; }, 3000);
+        } else {
+            const btn = document.getElementById('copyQuizletBtn');
+            const originalText = btn.innerText;
+            btn.innerText = "⚠️ Füge zuerst Wörter hinzu!";
+            setTimeout(() => { btn.innerText = originalText; }, 3000);
+        }
+    }
+    
+    // --- 6. Navigation Link Fix ---
+    document.getElementById('navTabsContainer').addEventListener('click', function(e) {
+        if (e.target.tagName === 'A' && !e.target.hasAttribute('onclick')) {
+            e.preventDefault();
+            const targetId = e.target.getAttribute('href');
+            if (targetId && targetId.startsWith('#') && targetId.length > 1) {
+                const targetSection = document.querySelector(targetId);
+                if (targetSection) {
+                    const headerOffset = 100;
+                    const elementPosition = targetSection.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                    window.scrollTo({ top: offsetPosition, behavior: "smooth" });
+                }
+            }
+        }
+    });
+
+    // --- 7. Floating Whiteboard Button Scroll ---
+    window.scrollToWhiteboard = function() {
+        const wbSection = document.getElementById('whiteboard');
+        if (wbSection) {
+            const headerOffset = 100;
+            const elementPosition = wbSection.getBoundingClientRect().top;
+            const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+            window.scrollTo({ top: offsetPosition, behavior: "smooth" });
+        }
+    }
+</script>
+
+<!-- ====== FIREBASE & ADVANCED SYNC SCRIPT ====== -->
+<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, onSnapshot, deleteDoc, collection, getDocs } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    // 1. Firebase Environment Setup
+    const firebaseConfig = {
+        apiKey: "AIzaSyAwo617EJQMIlwmlwFNKVwEdKWsTPXuDqs",
+        authDomain: "deutscheea.firebaseapp.com",
+        databaseURL: "https://deutscheea-default-rtdb.europe-west1.firebasedatabase.app",
+        projectId: "deutscheea",
+        storageBucket: "deutscheea.firebasestorage.app",
+        messagingSenderId: "367134807877",
+        appId: "1:367134807877:web:bf196c0c64f4ea9dfd502c",
+        measurementId: "G-QWHQYEYL76"
+    };
+    
+    // Unique ID for this specific lesson
+    const appId = 'German-A2-Lektion-1';
+
+    const statusText = document.getElementById('syncText');
+    const statusDot = document.getElementById('syncDot');
+    function setStatus(text, color) {
+        if(statusText) statusText.innerText = text;
+        if(statusDot) statusDot.style.background = color;
+    }
+
+    if (!firebaseConfig) {
+        setStatus('Offline Mode', '#94A3B8');
+    } else {
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+        let currentUser = null;
+        let isSyncSetup = false;
+        
+        const myCursorColor = '#' + Math.floor(Math.random()*16777215).toString(16).padStart(6, '0');
+        let myCursorName = "Schüler";
+
+        const editables = document.querySelectorAll('[contenteditable="true"]');
+        const originalStates = {};
+        
+        editables.forEach((el, index) => {
+            el.dataset.syncId = 'edit-' + index;
+            originalStates['edit-' + index] = el.innerHTML;
+        });
+        
+        // Track the original order of the drag items for reset
+        const originalDragOrders = {
+            'mysteryVocab': ['drag-3', 'drag-6', 'drag-1', 'drag-4', 'drag-2', 'drag-5']
+        };
+        let isEditing = null;
+
+        function debounce(func, wait) {
+            let timeout;
+            return function(...args) {
+                clearTimeout(timeout);
+                timeout = setTimeout(() => func(...args), wait);
+            };
+        }
+
+        const initAuth = async () => {
+            try {
+                await signInAnonymously(auth);
+            } catch (e) {
+                setStatus('Auth Failed', '#D64550');
+            }
+        };
+
+        onAuthStateChanged(auth, (user) => {
+            currentUser = user;
+            if (user && !isSyncSetup) {
+                isSyncSetup = true;
+                
+                getDocs(collection(db, 'artifacts', appId, 'public', 'data', 'cursors')).then(snap => {
+                    myCursorName = "Schüler " + (snap.size + 1);
+                    setStatus('Live Sync On', '#E8A838'); 
+                    setupRealtimeSync(db, appId);
+                    setupLiveCursors(db, appId);
+                }).catch(err => {
+                    myCursorName = "Schüler " + (Math.floor(Math.random() * 99) + 1);
+                    setStatus('Live Sync On', '#E8A838'); 
+                    setupRealtimeSync(db, appId);
+                    setupLiveCursors(db, appId);
+                });
+
+            } else if (!user) {
+                setStatus('Disconnected', '#D64550');
+            }
+        });
+
+        initAuth();
+
+        function setupRealtimeSync(db, appId) {
+            const textRef = doc(db, 'artifacts', appId, 'public', 'data', 'lesson_state', 'text_edits');
+            const dragRef = doc(db, 'artifacts', appId, 'public', 'data', 'lesson_state', 'drag_order');
+            const wbRef = doc(db, 'artifacts', appId, 'public', 'data', 'lesson_state', 'whiteboard');
+
+            window.saveTextUpdate = (el) => {
+                if (!currentUser) return;
+                setDoc(textRef, { [el.dataset.syncId]: el.innerHTML }, { merge: true });
+            };
+
+            window.attachEditableListeners = (el) => {
+                el.addEventListener('focus', () => { isEditing = el.dataset.syncId; });
+                el.addEventListener('blur', () => { isEditing = null; window.saveTextUpdate(el); });
+                el.addEventListener('input', debounce(() => { 
+                    if (isEditing === el.dataset.syncId) window.saveTextUpdate(el); 
+                }, 500));
+            };
+
+            editables.forEach(el => window.attachEditableListeners(el));
+
+            window.addNewTab = (e) => {
+                e.preventDefault();
+                const container = document.getElementById('navTabsContainer');
+                const newLi = document.createElement('li');
+                const newId = 'edit-tab-' + Date.now();
+                newLi.innerHTML = `<a href="#" contenteditable="true" data-sync-id="${newId}">Neuer Tab</a>`;
+                container.appendChild(newLi);
+                
+                const newAnchor = newLi.querySelector('a');
+                window.attachEditableListeners(newAnchor);
+                
+                if (currentUser) {
+                    setDoc(textRef, { 'nav_tabs_structure': container.innerHTML }, { merge: true });
+                }
+            };
+
+            onSnapshot(textRef, (snap) => {
+                if (snap.exists()) {
+                    const data = snap.data();
+                    for (const [syncId, html] of Object.entries(data)) {
+                        
+                        if (syncId === 'nav_tabs_structure') {
+                            const container = document.getElementById('navTabsContainer');
+                            if (!container.contains(document.activeElement)) {
+                                container.innerHTML = html;
+                                container.querySelectorAll('[contenteditable="true"]').forEach(a => window.attachEditableListeners(a));
+                            }
+                            continue;
+                        }
+
+                        if (isEditing !== syncId) {
+                            const el = document.querySelector(`[data-sync-id="${syncId}"]`);
+                            if (el && el.innerHTML !== html) {
+                                el.innerHTML = html;
+                            }
+                        }
+                    }
+                } else {
+                    Object.entries(originalStates).forEach(([syncId, html]) => {
+                        const el = document.querySelector(`[data-sync-id="${syncId}"]`);
+                        if (el && el.innerHTML !== html) el.innerHTML = html;
+                    });
+                }
+            });
+
+            document.addEventListener('paste', function(e) {
+                const target = e.target;
+                if (!target.closest('[contenteditable="true"]')) return;
+
+                const items = (e.clipboardData || window.clipboardData).items;
+                for (let index in items) {
+                    const item = items[index];
+                    if (item.kind === 'file' && item.type.startsWith('image/')) {
+                        e.preventDefault();
+                        const blob = item.getAsFile();
+                        const reader = new FileReader();
+                        reader.onload = function(event) {
+                            const img = new Image();
+                            img.onload = function() {
+                                const canvas = document.createElement('canvas');
+                                const MAX_WIDTH = 800; 
+                                let width = img.width;
+                                let height = img.height;
+                                if (width > MAX_WIDTH) {
+                                    height *= MAX_WIDTH / width;
+                                    width = MAX_WIDTH;
+                                }
+                                canvas.width = width;
+                                canvas.height = height;
+                                const ctx = canvas.getContext('2d');
+                                ctx.drawImage(img, 0, 0, width, height);
+                                const dataUrl = canvas.toDataURL('image/jpeg', 0.8);
+                                
+                                const imgWrapper = `<div contenteditable="false" style="margin: 16px 0; text-align: center;"><img src="${dataUrl}" style="max-width: 100%; border-radius: 8px; box-shadow: var(--shadow-sm);"></div><p><br></p>`;
+                                target.focus();
+                                document.execCommand('insertHTML', false, imgWrapper);
+                                target.dispatchEvent(new Event('input', { bubbles: true }));
+                            };
+                            img.src = event.target.result;
+                        };
+                        reader.readAsDataURL(blob);
+                        return; 
+                    }
+                }
+
+                const pasteText = (e.clipboardData || window.clipboardData).getData('text');
+                if (pasteText) {
+                    const ytMatch = pasteText.match(/(?:https?:\/\/)?(?:www\.)?(?:youtube\.com\/(?:[^\/\n\s]+\/\S+\/|(?:v|e(?:mbed)?)\/|\S*?[?&]v=)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+                    if (ytMatch && ytMatch[1]) {
+                        e.preventDefault();
+                        const iframeWrapper = `<div contenteditable="false" style="margin: 16px 0; user-select: none; text-align: center;"><iframe width="560" height="315" src="https://www.youtube.com/embed/${ytMatch[1]}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius: 8px; max-width: 100%;"></iframe></div><p><br></p>`;
+                        document.execCommand('insertHTML', false, iframeWrapper);
+                        target.dispatchEvent(new Event('input', { bubbles: true }));
+                        return;
+                    }
+
+                    const urlRegex = /^(https?:\/\/[^\s]+)$/i;
+                    if (urlRegex.test(pasteText.trim())) {
+                        e.preventDefault();
+                        const link = `<a href="${pasteText.trim()}" target="_blank" style="color: var(--teal); text-decoration: underline;" contenteditable="false">${pasteText.trim()}</a>`;
+                        document.execCommand('insertHTML', false, link);
+                        target.dispatchEvent(new Event('input', { bubbles: true })); 
+                        return;
+                    }
+                }
+            });
+
+            window.syncDragOrder = (columnId) => {
+                if (!currentUser) return;
+                const dragContainer = document.getElementById(columnId);
+                if(!dragContainer) return;
+                const currentOrder = Array.from(dragContainer.children).map(child => child.id);
+                setDoc(dragRef, { [columnId]: currentOrder }, { merge: true });
+            };
+
+            onSnapshot(dragRef, (snap) => {
+                if (snap.exists()) {
+                    const data = snap.data();
+                    
+                    Object.keys(originalDragOrders).forEach(columnId => {
+                        const dragContainer = document.getElementById(columnId);
+                        if (!dragContainer) return;
+                        
+                        if (data[columnId]) {
+                            data[columnId].forEach(id => {
+                                const el = document.getElementById(id);
+                                if (el) dragContainer.appendChild(el);
+                            });
+                        }
+                    });
+                } else {
+                    Object.keys(originalDragOrders).forEach(columnId => {
+                        const dragContainer = document.getElementById(columnId);
+                        if (!dragContainer) return;
+                        
+                        originalDragOrders[columnId].forEach(id => {
+                            const el = document.getElementById(id);
+                            if (el) dragContainer.appendChild(el);
+                        });
+                    });
+                }
+            });
+
+            window.syncWhiteboardDraw = debounce(() => {
+                if (!currentUser) return;
+                const canvas = document.getElementById('boardCanvas');
+                const dataUrl = canvas.toDataURL('image/png', 0.5);
+                setDoc(wbRef, { image: dataUrl, clearTimestamp: window.lastClear || 0 }, { merge: true });
+                pendingDraw = false;
+            }, 800);
+
+            window.syncWhiteboardClear = () => {
+                if (!currentUser) return;
+                const ts = Date.now();
+                window.lastClear = ts;
+                setDoc(wbRef, { clearTimestamp: ts, image: null }, { merge: true });
+            };
+
+            onSnapshot(wbRef, (snap) => {
+                if (snap.exists()) {
+                    const data = snap.data();
+                    const canvas = document.getElementById('boardCanvas');
+                    const ctx = canvas.getContext('2d');
+                    
+                    if (data.clearTimestamp > (window.lastClear || 0)) {
+                        ctx.clearRect(0, 0, canvas.width, canvas.height);
+                        window.lastClear = data.clearTimestamp;
+                        return;
+                    }
+                    
+                    if (data.image && !pendingDraw) {
+                        const img = new Image();
+                        img.onload = () => {
+                            ctx.clearRect(0, 0, canvas.width, canvas.height);
+                            ctx.drawImage(img, 0, 0);
+                        };
+                        img.src = data.image;
+                    }
+                }
+            });
+        }
+        
+        function setupLiveCursors(db, appId) {
+            const cursorsCol = collection(db, 'artifacts', appId, 'public', 'data', 'cursors');
+            const myCursorRef = doc(db, 'artifacts', appId, 'public', 'data', 'cursors', currentUser.uid);
+            const container = document.getElementById('liveCursorsContainer');
+
+            document.addEventListener('mousemove', debounce((e) => {
+                if (!currentUser) return;
+                const xOffset = e.pageX - (window.innerWidth / 2);
+                setDoc(myCursorRef, {
+                    xOffset: xOffset,
+                    y: e.pageY,
+                    color: myCursorColor,
+                    name: myCursorName,
+                    timestamp: Date.now()
+                });
+            }, 400)); 
+
+            onSnapshot(cursorsCol, (snap) => {
+                snap.docChanges().forEach(change => {
+                    const id = change.doc.id;
+                    if (id === currentUser.uid) return; 
+
+                    if (change.type === 'removed') {
+                        const cursorEl = document.getElementById('cursor-' + id);
+                        if (cursorEl) cursorEl.remove();
+                    } else {
+                        const data = change.doc.data();
+                        
+                        if (Date.now() - data.timestamp > 60000) {
+                            const cursorEl = document.getElementById('cursor-' + id);
+                            if (cursorEl) cursorEl.remove();
+                            return;
+                        }
+
+                        let cursorEl = document.getElementById('cursor-' + id);
+                        if (!cursorEl) {
+                            cursorEl = document.createElement('div');
+                            cursorEl.id = 'cursor-' + id;
+                            cursorEl.className = 'remote-cursor';
+                            cursorEl.innerHTML = `
+                                <svg viewBox="0 0 24 24" fill="${data.color}" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 2L20 10.5L12 13.5L9 22L4 2Z" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+                                </svg>
+                                <div class="remote-cursor-label" style="background: ${data.color}">${data.name}</div>
+                            `;
+                            container.appendChild(cursorEl);
+                        }
+                        
+                        const adjustedX = (window.innerWidth / 2) + data.xOffset;
+                        cursorEl.style.left = adjustedX + 'px';
+                        cursorEl.style.top = data.y + 'px';
+                    }
+                });
+            });
+
+            window.addEventListener('beforeunload', () => {
+                if (currentUser) deleteDoc(myCursorRef);
+            });
+        }
+
+        window.resetLesson = async () => {
+            if (!currentUser) return;
+            if (!confirm("Bist du sicher, dass du die Lektion zurücksetzen möchtest? (Вы уверены, что хотите сбросить урок? Все изменения будут удалены)")) return;
+            
+            setStatus('Resetting...', '#E8A838');
+            const textRef = doc(db, 'artifacts', appId, 'public', 'data', 'lesson_state', 'text_edits');
+            const dragRef = doc(db, 'artifacts', appId, 'public', 'data', 'lesson_state', 'drag_order');
+            const wbRef = doc(db, 'artifacts', appId, 'public', 'data', 'lesson_state', 'whiteboard');
+            
+            await deleteDoc(textRef);
+            await deleteDoc(dragRef);
+            
+            const ts = Date.now();
+            window.lastClear = ts;
+            await setDoc(wbRef, { clearTimestamp: ts, image: null });
+
+            const quizletInputs = document.querySelectorAll('.word-row input');
+            quizletInputs.forEach(input => input.value = '');
+            
+            setTimeout(() => setStatus('Live Sync On', '#14A3A8'), 1000);
+        };
+    }
+</script>
+</body>
+</html>
